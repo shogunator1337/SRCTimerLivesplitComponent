@@ -1,0 +1,11 @@
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSplit.SRCTimer.csproj.AssemblyReference.cache
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSplit.UI.Components.SRCTimerSettings.resources
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSplit.SRCTimer.csproj.GenerateResource.cache
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSplit.SRCTimer.csproj.CoreCompileInputs.cache
+I:\livesplit2\bin\Release\Components\x86\livesplit_core.dll
+I:\livesplit2\bin\Release\Components\x64\livesplit_core.dll
+I:\livesplit2\bin\Release\Components\LiveSplit.SRCTimer.dll
+I:\livesplit2\bin\Release\Components\LiveSplit.SRCTimer.pdb
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSpli.6F7E6264.Up2Date
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSplit.SRCTimer.dll
+I:\livesplit2\components\LiveSplit.SRCTimer\obj\Release\LiveSplit.SRCTimer.pdb
