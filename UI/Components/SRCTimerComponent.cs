@@ -248,6 +248,7 @@ namespace LiveSplit.UI.Components
                 var data = new
                 {
                     uploadKey = Settings.UploadKey,
+                    password = Settings.Password,
                     layouts = layouts,
                     gameTime = ToMs(State.CurrentTime[TimingMethod.GameTime]),
                     timestamp = DateTime.UtcNow.ToString("o")
@@ -345,6 +346,7 @@ namespace LiveSplit.UI.Components
                 startTime = State.AttemptStarted.Time.ToUniversalTime(),
                 endTime = State.AttemptEnded.Time.ToUniversalTime(),
                 uploadKey = Settings.UploadKey,
+                    password = Settings.Password,
                 isPaused = TimerPaused,
                 GameTimerPaused = GameTimerPaused,
                 IsGameTimePaused = State.IsGameTimePaused,
